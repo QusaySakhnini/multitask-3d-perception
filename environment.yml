@@ -1,0 +1,25 @@
+name: myproject
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - ipykernel
+  - gxx_linux-64
+  - cudatoolkit
+  - pip
+  - pip:
+      - torch
+      - torchvision
+      - torchaudio
+      - matplotlib
+      - pandas
+      - numpy
+      - scikit-learn
+      - Pillow
+      - matplotlib
+      - opencv-python
+      - plyfile
+      - trimesh
+      - networkx
+      - open3d

@@ -1,0 +1,20 @@
+0	Wall
+1	Floor
+2	Cabinet
+3	Bed
+4	Chair
+5	Sofa
+6	Table
+7	Door
+8	Window
+9	Bookshelf
+10	Picture
+11	Counter
+12	Desk
+13	Curtain
+14	Refrigerator
+15	Shower curtain
+16	Toilet
+17	Sink
+18	Bathtub
+19	Otherfurniture
