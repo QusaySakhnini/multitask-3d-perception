@@ -28,7 +28,7 @@ if __name__ == '__main__':
 
     # TRAINING DETAILS
     parser.add_argument(
-        '--num_classes',
+        '--num_class',
         type=int,
         required=False,
         default=4,
@@ -50,7 +50,7 @@ if __name__ == '__main__':
     )
     parser.add_argument(
         '--lr',
-        type=double,
+        type=float,
         required=False,
         default=0.001,
         help='Learning rate'
@@ -89,7 +89,7 @@ if __name__ == '__main__':
 
     args = parser.parse_args()
 
-    train_dataset = ScanNetSegDetDataset(args.dataset_dir, 'train', transform=TranslateToOrigin())
+    train_dataset = ScanNetSegDetDataset(args.data_dir, 'train', transform=TranslateToOrigin())
 
     trainer = Trainer(train_dataset, args)
     trainer.train()
