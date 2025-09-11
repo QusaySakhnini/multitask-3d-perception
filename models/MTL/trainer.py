@@ -125,9 +125,9 @@ class Trainer():
                 det_loss, end_points = self.det_criterion(end_points, DC)
                 loss = seg_loss + 0.1 * det_loss
 
-                optimizer.zero_grad()
+                self.optimizer.zero_grad()
                 loss.backward()
-                optimizer.step()
+                self.optimizer.step()
                 train_loss += loss.item()
 
             return train_loss / float(batch_idx + 1)
