@@ -29,6 +29,7 @@ these tasks yields a coherent scene understanding
 2. Create environment
 ```bash
   conda env create -f environment.yml -n MTL
+  conda activate MTL 
   cd MTL
 ```
 
@@ -40,3 +41,5 @@ these tasks yields a coherent scene understanding
   cd ../../models/votenet/pointnet2
   python setup.py install
 ```
+
+# You can run demo
