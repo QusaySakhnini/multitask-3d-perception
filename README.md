@@ -27,5 +27,16 @@ these tasks yields a coherent scene understanding
 # How to use this repo: 
 1. Clone the Repo
 2. Create environment
-´´´ bash
-  conda env create -f environment.yml -n MTL 
+```bash
+  conda env create -f environment.yml -n MTL
+  cd MTL
+```
+
+3. Install dependencies
+```bash
+  cd models/scn
+  python setup.py install
+
+  cd ../../models/votenet/pointnet2
+  python setup.py install
+```
