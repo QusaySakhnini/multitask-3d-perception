@@ -23,3 +23,9 @@ these tasks yields a coherent scene understanding
 ![](images/QualitativeResults2.png)
 ![](images/QualitativeResults3.png)
 
+
+# How to use this repo: 
+1. Clone the Repo
+2. Create environment
+´´´ bash
+  conda env create -f environment.yml -n MTL 
