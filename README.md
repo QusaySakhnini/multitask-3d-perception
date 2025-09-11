@@ -1,1 +1,19 @@
 # MTL
+
+In this work, we present a unified framework based on multi-task
+learning (MTL) that combines SparseConvNet U-Net for semantic
+segmentation and VoteNet for object detection. The framework al-
+lows for knowledge exchange across the tasks, with a novel Farthest
+Point Sampling (FPS) based point selection mechanism, guided by
+segmentation results to focus detection on object-relevant regions.
+This approach produces improved predictions while also reducing
+redundant computations.
+Evaluated on the ScanNet Dataset, our framework achieved 60.0%
+mIoU for semantic segmentation and 37.8% mAP for object detection,
+outperforming its own baselines (55.7% mIoU and 33.4% mAP, respec-
+tively). Furthermore, it resulted in efficiency and computational com-
+plexity gains, including 2.9% fewer parameters, 2.7 ms faster infer-
+ence, and 41% fewer MAC operations compared to combined single-
+task baselines. Qualitative results further confirms that combining
+these tasks yields a coherent scene understanding
+
