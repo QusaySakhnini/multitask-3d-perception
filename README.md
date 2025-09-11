@@ -17,3 +17,9 @@ ence, and 41% fewer MAC operations compared to combined single-
 task baselines. Qualitative results further confirms that combining
 these tasks yields a coherent scene understanding
 
+
+
+![](images/QualitativeResults1.png)
+![](images/QualitativeResults2.png)
+![](images/QualitativeResults3.png)
+
