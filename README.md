@@ -23,9 +23,6 @@ these tasks yields a coherent scene understanding
 ![](images/QualitativeResults2.png)
 ![](images/QualitativeResults3.png)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/python-3.8+-blue.svg)]()
-[![PyTorch](https://img.shields.io/badge/PyTorch-1.12+-red.svg)]()
 
 ## How to use this repo: 
 1. Clone the Repo
