@@ -23,6 +23,9 @@ these tasks yields a coherent scene understanding
 ![](images/QualitativeResults2.png)
 ![](images/QualitativeResults3.png)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.8+-blue.svg)]()
+[![PyTorch](https://img.shields.io/badge/PyTorch-1.12+-red.svg)]()
 
 ## How to use this repo: 
 1. Clone the Repo
@@ -55,7 +58,8 @@ these tasks yields a coherent scene understanding
 5. Download the pretrained model and put it in the root of MTL repo, you find the pretrained model [Here](https://drive.google.com/drive/folders/1-h2SsPuBON_oi4Amcc5kN_b4Qr7FzaVn?usp=sharing)
 
 
-## To run demo 
+## Quick start
+After downloading the pretrained model, you can run demo:
 ```bash
   python demo.py --data_dir /path/to/scans --pretrained /path/to/MTL.pth
 ```
