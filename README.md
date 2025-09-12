@@ -45,13 +45,31 @@ these tasks yields a coherent scene understanding
 4. Extract scannet scans
 ```bash
   cd scannet
-  python batch_load_scannet_data.py --scannet_dir .......... --output_dir ..........
+  python batch_load_scannet_data.py --scannet_dir /path/to/scannet --output_dir /path/to/output
 ```
 
 5. Download the pretrained model and put it in the root of MTL repo, you find the pretrained model [Here](https://drive.google.com/drive/folders/1-h2SsPuBON_oi4Amcc5kN_b4Qr7FzaVn?usp=sharing)
 
 
-# You can start by testing this repo by running demo 
+# To run demo 
 ```bash
-  python demo.py --data_dir .......... --pretrained ..........
+  python demo.py --data_dir /path/to/scans --pretrained /path/to/MTL.pth
+```
+
+## Acknowledgments
+
+This repository makes use of prior open-source projects.
+We gratefully acknowledge the following projects:
+
+- [SparseConvNet](https://github.com/facebookresearch/SparseConvNet)  
+  Copyright (c) Facebook, Inc. and its affiliates. All rights reserved.
+  Licensed under the BSD license.  
+
+- [VoteNet](https://github.com/facebookresearch/votenet)  
+  Copyright (c) Facebook, Inc. and its affiliates.  
+  Licensed under the MIT license.  
+
+We have retained the original file headers and included the corresponding license files in this repository as required.
+
+
 
