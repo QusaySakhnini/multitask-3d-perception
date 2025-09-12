@@ -86,7 +86,7 @@ This repository makes use of prior open-source projects.
 We gratefully acknowledge the following projects:
 
 - [SparseConvNet](https://github.com/facebookresearch/SparseConvNet)  
-  Copyright (c) Facebook, Inc. and its affiliates. All rights reserved.
+  Copyright (c) Facebook, Inc. and its affiliates. All rights reserved.\
   Licensed under the BSD license.  
 
 - [VoteNet](https://github.com/facebookresearch/votenet)  
