@@ -24,13 +24,17 @@ these tasks yields a coherent scene understanding
 ![](images/QualitativeResults3.png)
 
 
-# How to use this repo: 
+## How to use this repo: 
 1. Clone the Repo
+```bash
+  git clone https://github.com/yourusername/MTL.git
+  cd MTL
+```
+
 2. Create environment
 ```bash
   conda env create -f environment.yml -n MTL
   conda activate MTL 
-  cd MTL
 ```
 
 3. Install dependencies
@@ -51,10 +55,29 @@ these tasks yields a coherent scene understanding
 5. Download the pretrained model and put it in the root of MTL repo, you find the pretrained model [Here](https://drive.google.com/drive/folders/1-h2SsPuBON_oi4Amcc5kN_b4Qr7FzaVn?usp=sharing)
 
 
-# To run demo 
+## To run demo 
 ```bash
   python demo.py --data_dir /path/to/scans --pretrained /path/to/MTL.pth
 ```
+Demo exports visual results of a scene to PNG images. 
+
+## To evaluate our MTL model 
+```bash
+  python eval.py --data_dir /path/to/scans --pretrained /path/to/MTL.pth 
+```
+
+## To train our MTL model 
+```bash
+  python train.py --data_dir /path/to/scans --ckpt_dir /path/to/save/checkpoints
+```
+Optional arguments: 
+  **--epochs:** Number of epochs to train 
+  **--batch_size:** Batch size
+  **--optimizer:** SGD or Adam 
+  **--lr:** Learning Rate 
+  **--exp_name:** Name of experiment
+  **--pretrained:** If you want to start from a checkpoint model
+
 
 ## Acknowledgments
 
