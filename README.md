@@ -70,13 +70,13 @@ Demo exports visual results of a scene to PNG images.
 ```bash
   python train.py --data_dir /path/to/scans --ckpt_dir /path/to/save/checkpoints
 ```
-Optional arguments: 
+Optional arguments: \
   **--epochs:** Number of epochs to train (default: 200) \
   **--batch_size:** Batch size (default: 8) \
   **--optimizer:** SGD or Adam (default: Adam) \
   **--lr:** Learning Rate (default: 0.001) \
   **--exp_name:** Name of experiment (default: MTL) \
-  **--pretrained:** If you want to start from a checkpoint model (optional) \
+  **--pretrained:** If you want to start from a checkpoint model (optional) 
 
 
 ## Acknowledgments
