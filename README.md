@@ -27,7 +27,7 @@ these tasks yields a coherent scene understanding
 ## How to use this repo: 
 1. Clone the Repo
 ```bash
-  git clone https://github.com/yourusername/MTL.git
+  git clone https://github.com/QusaySakhnini/MTL.git
   cd MTL
 ```
 
