@@ -2,22 +2,26 @@
 A Unified Multi-task Learning for Semantic Segmentation and Object Detection in 3D Point Cloud
 One network that segments and detects objects in 3D point clouds, and beats separate single-task models on both while running faster and lighter.
 
-Results (ScanNet)
+### Results (ScanNet)
 |Model	                |Segmentation mIoU |	Detection mAP|
 |----                   |----              |----             |
 |Single-task baselines  |	55.7%          |	33.4%        |
 |This work (multi-task) |	60.0%          |	37.8%        | 
 
-Compared with running the two tasks separately:
+### Compared with running the two tasks separately:
 41% fewer MAC operations
 2.7 ms faster inference
 2.9% fewer parameters
 Lower compute matters for robots, vehicles and other edge devices where perception has to run in real time on limited hardware.
-How it works
+
+### How it works
+
 The framework combines a SparseConvNet U-Net for semantic segmentation with VoteNet for 3D object detection.
 The key idea is segmentation-guided Farthest Point Sampling. Instead of sampling seed points uniformly across the scene, the detector samples them from regions the segmentation branch marks as object-relevant. Detection spends its capacity on objects rather than on floors and walls, which improves accuracy and cuts wasted computation.
+
 ![](images/architecture.png)
-More results
+
+### More results
 	
 ![](images/QualitativeResults2.png)	![](images/QualitativeResults3.png)
 
