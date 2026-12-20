@@ -1,11 +1,12 @@
-# Multi-Task 3D Perception: Joint Semantic Segmentation and Object Detection on Point Clouds
+# Multitask Learning
+A Unified Multi-task Learning for Semantic Segmentation and Object Detection in 3D Point Cloud
 One network that segments and detects objects in 3D point clouds, and beats separate single-task models on both while running faster and lighter.
 
 Results (ScanNet)
-|Model	|Segmentation mIoU	|Detection mAP|
------------------------------------------
-|Single-task baselines|	55.7%|	33.4%|
-|This work (multi-task)|	60.0%|	37.8%|
+|Model	                |Segmentation mIoU |	Detection mAP|
+|----                   |----              |----             |
+|Single-task baselines  |	55.7%          |	33.4%        |
+|This work (multi-task) |	60.0%          |	37.8%        | 
 Compared with running the two tasks separately:
 41% fewer MAC operations
 2.7 ms faster inference
@@ -17,7 +18,7 @@ The key idea is segmentation-guided Farthest Point Sampling. Instead of sampling
 ![](images/architecture.png)
 More results
 	
-|![](images/QualitativeResults2.png)	|![](images/QualitativeResults3.png)|
+![](images/QualitativeResults2.png)	![](images/QualitativeResults3.png)
 
 ## How to use this repo:
 Clone the Repo
