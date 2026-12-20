@@ -14,6 +14,7 @@ One network that segments and detects objects in 3D point clouds, and beats sepa
 - 41% fewer MAC operations
 - 2.7 ms faster inference
 - 2.9% fewer parameters
+  
 Lower compute matters for robots, vehicles and other edge devices where perception has to run in real time on limited hardware.
 
 ### How it works
