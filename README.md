@@ -25,6 +25,7 @@ The key idea is segmentation-guided Farthest Point Sampling. Instead of sampling
 	
 
 ![](images/QualitativeResults3.png)
+|   |   |
 |---|---|
 | ![](images/QualitativeResults2.png) | ![](images/QualitativeResults1.png) |
 
