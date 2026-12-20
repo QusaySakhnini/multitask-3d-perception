@@ -2,6 +2,8 @@
 A Unified Multi-task Learning for Semantic Segmentation and Object Detection in 3D Point Cloud
 One network that segments and detects objects in 3D point clouds, and beats separate single-task models on both while running faster and lighter.
 
+![](images/architecture.png)
+
 ### Results (ScanNet)
 |Model	                |Segmentation mIoU |	Detection mAP|
 |----                   |----              |----             |
@@ -19,11 +21,12 @@ Lower compute matters for robots, vehicles and other edge devices where percepti
 The framework combines a SparseConvNet U-Net for semantic segmentation with VoteNet for 3D object detection.
 The key idea is segmentation-guided Farthest Point Sampling. Instead of sampling seed points uniformly across the scene, the detector samples them from regions the segmentation branch marks as object-relevant. Detection spends its capacity on objects rather than on floors and walls, which improves accuracy and cuts wasted computation.
 
-![](images/architecture.png)
-
 ### More results
 	
-![](images/QualitativeResults2.png)	![](images/QualitativeResults3.png)
+
+| | |
+|---|---|
+| ![](images/QualitativeResults2.png) | ![](images/QualitativeResults3.png) |
 
 ## How to use this repo:
 Clone the Repo
@@ -47,24 +50,24 @@ Install dependencies
 Extract scannet scans
 ```bash
   cd scannet
-  python batch\_load\_scannet\_data.py --scannet\_dir /path/to/scannet --output\_dir /path/to/output
+  python batch_load_scannet_data.py --scannet_dir /path/to/scannet --output_dir /path/to/output
 ```
-Download the pretrained model and put it in the root of MTL repo, you find the pretrained model Here
+Download the [pretrained model](https://drive.google.com/drive/folders/1-h2SsPuBON_oi4Amcc5kN_b4Qr7FzaVn?usp=sharing) and put it in the root of the repo.
 
 ## Quick start
 After downloading the pretrained model, you can run demo:
 ```bash
-  python demo.py --data\_dir /path/to/scans --pretrained /path/to/MTL.pth
+  python demo.py --data_dir /path/to/scans --pretrained /path/to/MTL.pth
 ```
 Demo exports visual results of a scene to PNG images.
 
-##To evaluate our MTL model
+## To evaluate our MTL model
 ```bash
-  python eval.py --data\_dir /path/to/scans --pretrained /path/to/MTL.pth 
+  python eval.py --data_dir /path/to/scans --pretrained /path/to/MTL.pth 
 ```
 ## To train our MTL model
 ```bash
-  python train.py --data\_dir /path/to/scans --ckpt\_dir /path/to/save/checkpoints
+  python train.py --data_dir /path/to/scans --ckpt_dir /path/to/save/checkpoints
 ```
 Optional arguments:  
 --epochs: Number of epochs to train (default: 200)  
@@ -90,10 +93,10 @@ Object Detection in 3D Point Cloud},
 ## Acknowledgments
 This repository makes use of prior open-source projects.
 We gratefully acknowledge the following projects:
-SparseConvNet  
+[SparseConvNet](https://github.com/facebookresearch/SparseConvNet)
 Copyright (c) Facebook, Inc. and its affiliates. All rights reserved.  
 Licensed under the BSD license.
-VoteNet  
+[VoteNet](https://github.com/facebookresearch/votenet) 
 Copyright (c) Facebook, Inc. and its affiliates.  
 Licensed under the MIT license.
 We have retained the original file headers and included the corresponding license files in this repository as required.
