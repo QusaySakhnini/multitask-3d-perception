@@ -1,5 +1,5 @@
-# Multitask Learning
-A Unified Multi-task Learning for Semantic Segmentation and Object Detection in 3D Point Cloud
+# Multitask Learning: A Unified Multi-task Learning for Semantic Segmentation and Object Detection in 3D Point Cloud.
+
 One network that segments and detects objects in 3D point clouds, and beats separate single-task models on both while running faster and lighter.
 
 ![](images/architecture.png)
