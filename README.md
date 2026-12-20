@@ -24,9 +24,9 @@ The key idea is segmentation-guided Farthest Point Sampling. Instead of sampling
 ### More results
 	
 
-| | |
+![](images/QualitativeResults3.png)
 |---|---|
-| ![](images/QualitativeResults2.png) | ![](images/QualitativeResults3.png) |
+| ![](images/QualitativeResults2.png) | ![](images/QualitativeResults1.png) |
 
 ## How to use this repo:
 Clone the Repo
