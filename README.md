@@ -80,7 +80,7 @@ Optional arguments:
 
 ## Thesis
 This repository accompanies my M.Sc. thesis in Computer Science and Engineering at Halmstad University.
-Full text: DiVA
+Full text: [DiVA](https://www.diva-portal.org/smash/record.jsf?pid=diva2:2023643)
 ```bibtex
 @mastersthesis{sakhnini_mtl,
   author = {Qusay Sakhnini},
@@ -101,4 +101,5 @@ Licensed under the BSD license.
 - [VoteNet](https://github.com/facebookresearch/votenet).
 Copyright (c) Facebook, Inc. and its affiliates.  
 Licensed under the MIT license.
+
 We have retained the original file headers and included the corresponding license files in this repository as required.
