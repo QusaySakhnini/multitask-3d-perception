@@ -7,6 +7,7 @@ Results (ScanNet)
 |----                   |----              |----             |
 |Single-task baselines  |	55.7%          |	33.4%        |
 |This work (multi-task) |	60.0%          |	37.8%        | 
+
 Compared with running the two tasks separately:
 41% fewer MAC operations
 2.7 ms faster inference
