@@ -94,10 +94,10 @@ Object Detection in 3D Point Cloud},
 ## Acknowledgments
 This repository makes use of prior open-source projects.
 We gratefully acknowledge the following projects:
-[SparseConvNet](https://github.com/facebookresearch/SparseConvNet)
+[SparseConvNet](https://github.com/facebookresearch/SparseConvNet).
 Copyright (c) Facebook, Inc. and its affiliates. All rights reserved.  
 Licensed under the BSD license.
-[VoteNet](https://github.com/facebookresearch/votenet) 
+[VoteNet](https://github.com/facebookresearch/votenet).
 Copyright (c) Facebook, Inc. and its affiliates.  
 Licensed under the MIT license.
 We have retained the original file headers and included the corresponding license files in this repository as required.
