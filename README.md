@@ -20,7 +20,7 @@ Lower compute matters for robots, vehicles and other edge devices where percepti
 ### How it works
 
 The framework combines a SparseConvNet U-Net for semantic segmentation with VoteNet for 3D object detection.
-The key idea is segmentation-guided Farthest Point Sampling. Instead of sampling seed points uniformly across the scene, the detector samples them from regions the segmentation branch marks as object-relevant. Detection spends its capacity on objects rather than on floors and walls, which improves accuracy and cuts wasted computation.
+The key idea is segmentation-guided Farthest Point Sampling. Instead of sampling seed points uniformly across the scene, the detector samples them from regions the segmentation branch marks as object-relevant, improving accuracy and reducing wasted computation.
 
 ### More results
 	
